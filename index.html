@@ -149,6 +149,24 @@ pointer-events: none;
 
 }
 
+.hero-top-note {
+
+position: relative;
+
+z-index: 1;
+
+font-size: 11px;
+
+color: var(--text-light);
+
+line-height: 1.7;
+
+margin-bottom: 12px;
+
+max-width: 680px;
+
+}
+
 .hero h1 {
 
 font-family: var(--font-serif);
@@ -590,6 +608,20 @@ line-height: 1.8;
 
 }
 
+.footer-meta {
+
+display: flex;
+
+flex-wrap: wrap;
+
+align-items: baseline;
+
+gap: 4px 12px;
+
+margin-top: 4px;
+
+}
+
 
 
 /* 装飾ドット */
@@ -665,10 +697,11 @@ background: repeating-linear-gradient(90deg, var(--border) 0, var(--border) 4px,
 </svg>
 
 
+<p class="hero-top-note"><strong>※本ページは個人が作成したものであり、名古屋市をはじめとする行政機関とは関係ありません。制度や手続きの最新情報・詳細は、各行政機関や公式窓口にてご確認ください。</strong></p>
 
-<h1>名古屋市の情報に、<br>迷わずたどり着け<br>るように。</h1>
+<h1>福祉の情報に、<br>迷わずたどり着け<br>るように。</h1>
 
-<p>名古屋市の行政サービスや支援制度に、もっと迷わずたどり着けるように。ご自身で検索する、相談員が調べる——それぞれの立場に合わせてつくったアプリをまとめました。</p>
+<p>名古屋市の福祉サービスや支援制度に、もっと迷わずたどり着けるように。ご自身で検索する、相談員が調べる——それぞれの立場に合わせてつくったアプリをまとめました。</p>
 
 
 
@@ -780,7 +813,7 @@ toggle.textContent = '＋';
 
 <h2 class="section-title">条件に合わせて探す</h2>
 
-<p class="section-desc">お住まいの地域や困りごとから、必要な福祉サービスをご自身で調べたいときに使えるアプリです。</p>
+<p class="section-desc">お住まいの地域や困りごとから、必要な行政サービスをご自身で調べたいときに使えるアプリです。</p>
 
 
 
@@ -986,7 +1019,13 @@ correctLevel: QRCode.CorrectLevel.M
 
 <p>掲載しているアプリの内容は、それぞれの提供元・制作者に帰属します。最新の情報は各アプリよりご確認ください。</p>
 
-<p style="margin-top:4px;">2026年9月更新</p>
+<div class="footer-meta">
+
+<span>2026年9月更新</span>
+
+<span><strong>個人作成サイトです。「produced by a.nishihara」</strong></span>
+
+</div>
 
 </footer>
 
